@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1014840422248",
+    "project_id": "lifesync-78867",
+    "storage_bucket": "lifesync-78867.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014840422248:android:0957c6e352cf6e7baa70dd",
+        "android_client_info": {
+          "package_name": "com.example.life_sycn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA647YBLt8Xv1z8HPfdANgdZ5pe80ohbRI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
